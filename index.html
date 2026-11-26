@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keenwiix Lab — цвет и шрифт для клиентов</title>
+    <meta name="description" content="Библиотека палитр и шрифтов для клиентских проектов: выбирайте по настроению, копируйте CSS, смотрите, как это работает в интерфейсе." />
+    <link rel="canonical" href="https://keenwiix.github.io/keenwiix-lab/" />
+
+    <meta property="og:title" content="Keenwiix Lab — цвет и шрифт для клиентов" />
+    <meta property="og:description" content="Палитры и шрифты, которые можно забрать с собой." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="ds.css" />
+    <link rel="stylesheet" href="lab.css" />
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" role="banner">
+        <nav class="nav-container" aria-label="Главная навигация">
+            <a href="index.html" class="logo" aria-label="Главная">
+                <span class="keenwiix-logo">keenwiix</span>
+                <span class="logo-suffix">Lab</span>
+            </a>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="palettes.html" role="menuitem">Палитры</a></li>
+                <li role="none"><a href="type.html" role="menuitem">Шрифты</a></li>
+                <li role="none"><a href="https://keenwiix.github.io/keenwiix-design-system/" role="menuitem">Система</a></li>
+                <li role="none"><a href="contact.html" role="menuitem" class="nav-cta">Контакты</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Мобильное меню">
+        <a href="palettes.html">Палитры</a>
+        <a href="type.html">Шрифты</a>
+        <a href="https://keenwiix.github.io/keenwiix-design-system/">Система</a>
+        <a href="contact.html">Контакты</a>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="lab-hero" aria-label="Введение">
+        <span class="lab-label">Keenwiix Lab · клиентская версия</span>
+        <h1>Цвет и шрифт, которые можно забрать с собой.</h1>
+        <p>
+            Две рабочие библиотеки для клиентских проектов. Выбираете палитру по настроению,
+            проверяете её на реальном интерфейсе и уносите готовые CSS-переменные. Находите шрифт,
+            смотрите его в своей фразе и копируете font stack. Никаких мудбордов, которые нельзя использовать.
+        </p>
+        <div class="lab-meta">
+            <span><strong>30</strong> палитр</span>
+            <span class="dot-sep">·</span>
+            <span><strong>33</strong> шрифта</span>
+            <span class="dot-sep">·</span>
+            <span><strong>12</strong> пар</span>
+            <span class="dot-sep">·</span>
+            <span>Готовый CSS вместо скриншотов</span>
+        </div>
+    </section>
+
+    <!-- ================= LIBRARIES ================= -->
+    <section class="lab-section" aria-label="Библиотеки">
+        <div class="lab-section-head">
+            <span class="num">01</span>
+            <h2>Начните с нужного.</h2>
+            <span class="aside">О обе библиотеки живут в одном стиле.</span>
+        </div>
+
+        <div class="hub-grid">
+            <a class="hub-card" href="palettes.html">
+                <span class="num">01 / ЦВЕТ</span>
+                <h3>Палитры</h3>
+                <p>
+                    Тридцать палитр по пять цветов. Фильтр по восьми настроениям, поиск по названию и hex,
+                    превью на кнопках и полях. Один клик — и цвет скопирован, вся палитра — тоже.
+                </p>
+                <span class="arrow">Открыть палитры <i class="fas fa-arrow-right"></i></span>
+            </a>
+
+            <a class="hub-card" href="type.html">
+                <span class="num">02 / ШРИФТЫ</span>
+                <h3>Шрифты</h3>
+                <p>
+                    Тридцать три гарнитуры и двенадцать проверенных пар. Напишите свою фразу один раз —
+                    и увидите её во всех шрифтах. Готовые пары экономят час споров о типографике.
+                </p>
+                <span class="arrow">Открыть шрифты <i class="fas fa-arrow-right"></i></span>
+            </a>
+        </div>
+
+        <a class="lab-back" href="https://keenwiix.github.io/keenwiix-design-system/"><i class="fas fa-arrow-left"></i> Вернуться в дизайн-систему</a>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="lab-section" aria-label="Как это работает">
+        <div class="lab-section-head">
+            <span class="num">02</span>
+            <h2>Как это работает.</h2>
+            <span class="aside">Три шага от настроения до кода.</span>
+        </div>
+
+        <div class="pairings-grid">
+            <div class="pairing-card">
+                <span class="pair-title">01 / Найдите</span>
+                <span class="pair-a">Выберите настроение</span>
+                <span class="pair-b">Спокойствие, земля, смелость, ретро…</span>
+                <p class="lab-note">Фильтр сужает тридцать палитр до нескольких подходящих за секунду.</p>
+            </div>
+            <div class="pairing-card">
+                <span class="pair-title">02 / Проверьте</span>
+                <span class="pair-a">Посмотрите в интерфейсе</span>
+                <span class="pair-b">Кнопки, бейджи, поля, карточки</span>
+                <p class="lab-note">Цвет видно не в квадратике, а там, где он будет жить.</p>
+            </div>
+            <div class="pairing-card">
+                <span class="pair-title">03 / Заберите</span>
+                <span class="pair-a">Скопируйте CSS</span>
+                <span class="pair-b">--bg, --surface, --accent, --text</span>
+                <p class="lab-note">Готовый кусок кода можно сразу вставлять в проект.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta-section" aria-label="Связаться">
+        <div class="cta-content">
+            <span class="label">Дальше</span>
+            <h2>
+                <span class="line"><span>Есть задача</span></span>
+                <span class="line"><span>со своим характером?</span></span>
+            </h2>
+            <p>Расскажите о бренде или проекте — мы соберём палитру и типографику под него.</p>
+            <a href="contact.html" class="btn-primary">
+                Написать нам <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="keenwiix-logo">keenwiix</span>
+                    <span class="logo-suffix">Lab</span>
+                </div>
+                <p>Цвет и шрифт с характером.</p>
+            </div>
+
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Лаборатория</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="palettes.html">Палитры</a></li>
+                        <li><a href="type.html">Шрифты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ссылки</h4>
+                    <ul>
+                        <li><a href="https://keenwiix.github.io/keenwiix-design-system/">Дизайн-система</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                        <li><a href="https://t.me/keenwiix">Telegram</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="contact.html">Сотрудничество</a></li>
+                        <li><a href="contact.html">Лицензии шрифтов</a></li>
+                        <li><a href="contact.html">Вопросы</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Keenwiix Lab. Концепт-проект.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-progress" aria-label="Наверх">0%</button>
+
+    <script src="ds.js"></script>
+</body>
+</html>

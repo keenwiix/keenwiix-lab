@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты — Keenwiix Lab</title>
+    <meta name="description" content="Свяжитесь с Keenwiix Lab: палитры, шрифты, лицензии и собственные проекты." />
+    <link rel="canonical" href="https://keenwiix.github.io/keenwiix-lab/contact.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="ds.css" />
+</head>
+<body>
+
+    <header class="site-header scrolled" role="banner">
+        <nav class="nav-container" aria-label="Главная навигация">
+            <a href="index.html" class="logo" aria-label="Главная">
+                <span class="keenwiix-logo">keenwiix</span>
+                <span class="logo-suffix">Lab</span>
+            </a>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="palettes.html" role="menuitem">Палитры</a></li>
+                <li role="none"><a href="type.html" role="menuitem">Шрифты</a></li>
+                <li role="none"><a href="https://keenwiix.github.io/keenwiix-design-system/" role="menuitem">Система</a></li>
+                <li role="none"><a href="contact.html" role="menuitem" class="nav-cta" aria-current="page">Контакты</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Мобильное меню">
+        <a href="palettes.html">Палитры</a>
+        <a href="type.html">Шрифты</a>
+        <a href="https://keenwiix.github.io/keenwiix-design-system/">Система</a>
+        <a href="contact.html">Контакты</a>
+    </div>
+
+    <main>
+        <section class="contact-page" aria-label="Контакты">
+            <div class="contact-card-wrap">
+                <div class="contact-card">
+
+                    <div class="contact-card-photo">
+                        <img src="avatar.jpeg" alt="Keenwiix Lab" loading="lazy" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-cubes photo-fallback\'></i>';" />
+                    </div>
+
+                    <div class="contact-card-logo">
+                        <span class="keenwiix-logo">keenwiix</span>
+                        <span class="logo-suffix">Lab</span>
+                    </div>
+
+                    <h2 class="contact-card-title">Вопрос по цвету или шрифту?</h2>
+
+                    <p class="contact-card-text">
+                        Палитры, типографика, лицензии шрифтов или свой проект —<br />
+                        напишите нам в Telegram.
+                    </p>
+
+                    <a href="https://t.me/keenwiix" target="_blank" rel="noopener" class="contact-card-btn">
+                        <i class="fab fa-telegram-plane"></i>
+                        <span>Написать в Telegram</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-bottom">
+            <p>&copy; 2026 Keenwiix Lab. Концепт-проект.</p>
+        </div>
+    </footer>
+
+    <script src="ds.js"></script>
+</body>
+</html>

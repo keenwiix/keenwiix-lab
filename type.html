@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Шрифты — Keenwiix Lab</title>
+    <meta name="description" content="Тридцать три шрифта, двенадцать пар и живое поле предпросмотра. Рабочая библиотека типографики для клиентских и продуктовых задач." />
+    <link rel="canonical" href="https://keenwiix.github.io/keenwiix-lab/type.html" />
+
+    <meta property="og:title" content="Шрифты — Keenwiix Lab" />
+    <meta property="og:description" content="Шрифт — это голос. Библиотека гарнитур и пар." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Anton&family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@400;700&family=Caveat:wght@400;700&family=Crimson+Pro:wght@400;700&family=DM+Sans:wght@400;600&family=DM+Serif+Display&family=Figtree:wght@400;600&family=Fraunces:wght@400;700&family=Geist:wght@400;600&family=Geist+Mono:wght@400;500&family=Gloock&family=IBM+Plex+Mono:wght@400;600&family=Inclusive+Sans:wght@400;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Lexend:wght@400;600&family=Lora:wght@400;700&family=Manrope:wght@400;600&family=Newsreader:ital@0;1&family=Onest:wght@400;600&family=Outfit:wght@400;600&family=Oswald:wght@400;600&family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600&family=Poppins:wght@400;600&family=Shantell+Sans:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700&family=Unbounded:wght@400;600&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="ds.css" />
+    <link rel="stylesheet" href="lab.css" />
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" role="banner">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="Homepage">
+                <span class="keenwiix-logo">keenwiix</span>
+                <span class="logo-suffix">Lab</span>
+            </a>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="palettes.html" role="menuitem">Палитры</a></li>
+                <li role="none"><a href="type.html" role="menuitem" aria-current="page">Шрифты</a></li>
+                <li role="none"><a href="https://keenwiix.github.io/keenwiix-design-system/" role="menuitem">Система</a></li>
+                <li role="none"><a href="contact.html" role="menuitem" class="nav-cta">Контакты</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Мобильное меню">
+        <a href="palettes.html">Палитры</a>
+        <a href="type.html">Шрифты</a>
+        <a href="https://keenwiix.github.io/keenwiix-design-system/">Система</a>
+        <a href="contact.html">Контакты</a>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="lab-hero" aria-label="Type Lab introduction">
+        <span class="lab-label">Шрифты · для клиентов</span>
+        <h1>Шрифт — это голос.</h1>
+        <p>
+            Рабочая библиотека гарнитур и пар. Тридцать три шрифта: sans, serif, display, mono,
+            рукописные и доступные семейства. Напишите свою фразу и увидите её в каждом из них.
+        </p>
+        <div class="lab-meta">
+            <span><strong>33</strong> шрифта</span>
+            <span class="dot-sep">·</span>
+            <span><strong>12</strong> пар</span>
+            <span class="dot-sep">·</span>
+            <span><strong>6</strong> категорий</span>
+            <span class="dot-sep">·</span>
+            <span>Живой предпросмотр</span>
+        </div>
+        <p class="lab-note">Все гарнитуры доступны на Google Fonts. Платные шрифты показаны только как ориентир.</p>
+    </section>
+
+    <!-- ================= TYPE LIBRARY ================= -->
+    <section class="lab-section" aria-label="Typeface library">
+        <div class="lab-section-head">
+            <span class="num">01</span>
+            <h2>Образцы.</h2>
+            <span class="aside">Измените фразу ниже — она обновится во всех образцах.</span>
+        </div>
+
+        <label class="lab-label" for="type-live-input">Ваша фраза во всех шрифтах</label>
+        <div class="live-input" id="type-live-input" contenteditable="true" role="textbox" aria-multiline="false" spellcheck="false">Дизайн — это то, что чувствуешь.</div>
+
+        <div class="lab-toolbar">
+            <div class="lab-filter-group" id="type-filters" role="group" aria-label="Фильтр шрифтов по категории"></div>
+            <input class="search-input" id="type-search" type="search" placeholder="Поиск по названию, категории или CSS…" aria-label="Поиск шрифтов" />
+        </div>
+
+        <div class="type-grid" id="type-grid"></div>
+
+        <a class="lab-back" href="palettes.html">Назад: Палитры <i class="fas fa-arrow-left"></i></a>
+        <a class="lab-back" href="index.html"><i class="fas fa-arrow-left"></i> На главную</a>
+    </section>
+
+    <!-- ================= PAIRINGS ================= -->
+    <section class="lab-section" aria-label="Type pairings">
+        <div class="lab-section-head">
+            <span class="num">02</span>
+            <h2>Пары, которые работают.</h2>
+            <span class="aside">Один голос для заголовка, другой для длинного текста.</span>
+        </div>
+        <div class="pairings-grid" id="pairing-grid"></div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta-section" aria-label="Call to action">
+        <div class="cta-content">
+            <span class="label">Дальше</span>
+            <h2>
+                <span class="line"><span>Словам нужен</span></span>
+                <span class="line"><span>правильный голос.</span></span>
+            </h2>
+            <p>Пришлите заголовок — мы найдём шрифт, который скажет его как надо.</p>
+            <a href="contact.html" class="btn-primary">
+                Написать нам <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="keenwiix-logo">keenwiix</span>
+                    <span class="logo-suffix">Lab</span>
+                </div>
+                <p>Цвет и шрифт с характером.</p>
+            </div>
+
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Лаборатория</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="palettes.html">Палитры</a></li>
+                        <li><a href="type.html">Шрифты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ссылки</h4>
+                    <ul>
+                        <li><a href="https://keenwiix.github.io/keenwiix-design-system/">Дизайн-система</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                        <li><a href="https://t.me/keenwiix">Telegram</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="contact.html">Сотрудничество</a></li>
+                        <li><a href="contact.html">Лицензии шрифтов</a></li>
+                        <li><a href="contact.html">Вопросы</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Keenwiix Lab. Концепт-проект.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-progress" aria-label="Наверх">0%</button>
+    <div class="lab-toast" id="lab-toast" role="status" aria-live="polite"></div>
+
+    <script src="ds.js"></script>
+    <script src="lab.js"></script>
+</body>
+</html>
